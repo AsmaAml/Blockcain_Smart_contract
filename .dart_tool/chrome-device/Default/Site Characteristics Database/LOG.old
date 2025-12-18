@@ -1,0 +1,5 @@
+2025/12/18-16:01:51.051 254c Log #3: 4 ops saved to Table #4 OK
+2025/12/18-16:01:51.076 254c Archiving C:\Users\user\AppData\Local\Temp\flutter_tools.9d077c59\flutter_tools_chrome_device.da5e0391\Default\Site Characteristics Database/000003.log: OK
+2025/12/18-16:01:51.076 254c Table #4: 4 entries OK
+2025/12/18-16:01:51.079 254c Archiving C:\Users\user\AppData\Local\Temp\flutter_tools.9d077c59\flutter_tools_chrome_device.da5e0391\Default\Site Characteristics Database/MANIFEST-000001: OK
+2025/12/18-16:01:51.090 254c **** Repaired leveldb C:\Users\user\AppData\Local\Temp\flutter_tools.9d077c59\flutter_tools_chrome_device.da5e0391\Default\Site Characteristics Database; recovered 1 files; 251 bytes. Some data may have been lost. ****
